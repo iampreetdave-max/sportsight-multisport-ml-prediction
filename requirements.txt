@@ -1,0 +1,12 @@
+# Core dependencies -- required
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+joblib>=1.2
+
+# Optional boosted-tree engines. sportsight.models auto-detects these at
+# import time (HAS_XGBOOST / HAS_LIGHTGBM) and transparently falls back to
+# scikit-learn's GradientBoostingRegressor / GradientBoostingClassifier if
+# neither is installed, so `python demo.py` runs end to end either way.
+xgboost>=1.7
+lightgbm>=3.3
